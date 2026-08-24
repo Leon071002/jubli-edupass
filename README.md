@@ -1,0 +1,2 @@
+# jubli-edupass
+qr pass
